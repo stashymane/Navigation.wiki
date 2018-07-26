@@ -3,8 +3,8 @@
 | navigation | | navigation.admin | Plugin administration command |
 | navigate | nav | navigation | Navigates to waypoints |
 | track | navtrack, trackplayer | navigation.track | Tracks players' positions |
-| waypoint | navwaypoint | navigation.edit | Edits navigation waypoints |
-| waypoints | waypointlist | navigation.list | Lists all available waypoints |
+| waypoint | wp, navwaypoint | navigation.edit | Edits navigation waypoints |
+| waypoints | wps, waypointlist | navigation.list | Lists all available waypoints |
 
 # Passive permissions
 | Permission | Description |
