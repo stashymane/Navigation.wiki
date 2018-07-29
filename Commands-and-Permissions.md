@@ -5,7 +5,7 @@
 | track | navtrack, trackplayer | navigation.track | Tracks players' positions. |
 | waypoint | wp, navwaypoint | navigation.edit | Edits navigation waypoints. |
 | waypoints | wps, waypointlist | navigation.list | Lists waypoints the player has access to. |
-| waypoints <all> | | navigation.list.all | List all waypoints registered on the server. |
+| waypoints [all] | | navigation.list.all | List all waypoints registered on the server. |
 
 # Passive permissions
 | Permission | Description |
