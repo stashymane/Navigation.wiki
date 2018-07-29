@@ -10,7 +10,7 @@
 # Passive permissions
 | Permission | Description |
 | --- | --- |
-| navigation.navigate.<id> | Allows navigating to a waypoint that requires permission |
+| navigation.navigate.[id] | Allows navigating to a waypoint that requires permission |
 | navigation.navigate.* | Allows navigating to all waypoints |
 | navigation.coordinates | Allows navigating to specific coordinates |
 | navigation.chatcoords | Displays the player clickable coordinates if sent via chat |
