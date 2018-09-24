@@ -1,6 +1,6 @@
 # Navigating & tracking
 To navigate to a waypoint, simply type `/navigate <waypoint>`, and to navigate to specific coordinates, type `/navigate <x> (y) <z>`. The Y axis is optional - if omitted, the plugin will not count height into the distance between you and the destination.  
-Don't know any waypoints? Type `/waypoints` to list all available options.  
+Don't know any waypoints? Type `/navigate` to list all available options.  
 To track a player, type `/track <player>`. The compass will now point to that player's location. To stop, type `/track`.
 
 # Creating/editing waypoints
